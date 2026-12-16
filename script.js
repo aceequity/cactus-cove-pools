@@ -8,7 +8,7 @@
       tag: '01 · SIGNATURE ROUTE',
       title: 'Weekly Pool Service',
       quoteValue: 'Weekly Pool Service',
-      cadence: 'Weekly route · Scottsdale',
+      cadence: 'Weekly route · Arizona',
       desc: 'Consistent, locked-in weekly care so your backyard stays crisp and swim-ready without you lifting a skimmer. Every visit includes top-to-bottom cleaning and a full mechanical check.',
       items: [
         'Surface skimming, wall brushing, and tile-line detailing',
@@ -22,7 +22,7 @@
       title: 'Precision Chemical Balancing',
       quoteValue: 'Chemical Balancing',
       cadence: 'Weekly or bi-weekly · Year-round',
-      desc: 'Scottsdale UV and hard water throw pool chemistry off fast. We dial in chlorine, pH, alkalinity, stabilizer, and calcium hardness so water feels silky and protects your plaster and equipment.',
+      desc: 'Arizona UV and hard desert water throw pool chemistry off fast. We dial in chlorine, pH, alkalinity, stabilizer, and calcium hardness so water feels silky and protects your plaster and equipment.',
       items: [
         'Full-spectrum water testing & accurate dosing',
         'Proactive algae and calcium scale prevention',
@@ -61,7 +61,7 @@
       title: 'Filter Cleans & Deep Maintenance',
       quoteValue: 'Filter Clean & Deep Care',
       cadence: 'Every 4–6 months · Seasonal prep',
-      desc: 'Your filter is the lungs of your pool. Regular deep teardowns restore full water pressure, sharpen clarity, and cut pump energy waste during brutal Scottsdale summers.',
+      desc: 'Your filter is the lungs of your pool. Regular deep teardowns restore full water pressure, sharpen clarity, and cut pump energy waste during brutal Arizona summers.',
       items: [
         'Complete cartridge or DE grid teardown and deep rinse',
         'O-ring lubrication and pressure gauge verification',
@@ -191,7 +191,7 @@
       `Hey Cactus Cove Pools!`,
       name ? `I'm ${name}.` : null,
       `Looking for a free estimate on ${quoteState.service} (${quoteState.poolType}).`,
-      area ? `Area: ${area}.` : `Located in Scottsdale.`
+      area ? `Area: ${area}.` : `Located in Arizona.`
     ].filter(Boolean);
     return `sms:+14809973425?&body=${encodeURIComponent(parts.join(' '))}`;
   };
@@ -240,7 +240,7 @@
       e.preventDefault();
       const name = clientName.value.trim() || 'there';
       const phone = clientPhone.value.trim();
-      const area = clientArea.value.trim() || 'Scottsdale';
+      const area = clientArea.value.trim() || 'Arizona';
       const mailSubject = encodeURIComponent(`Free Pool Estimate — ${quoteState.service}`);
       const mailBody = encodeURIComponent(
         `Name: ${name}\nPhone: ${phone}\nArea: ${area}\nService: ${quoteState.service}\nPool Type: ${quoteState.poolType}`
@@ -259,18 +259,18 @@
   }
 
   /* ------------------------------------------------------------------------
-     Fullscreen Lightbox for Real Scottsdale Work Photos
+     Fullscreen Lightbox for Real Arizona Work Photos
      ------------------------------------------------------------------------ */
   const LIGHTBOX_ITEMS = [
     {
       src: 'assets/work-before.jpg',
-      title: 'Before · Scottsdale Vacation Rental Pool',
+      title: 'Before · Arizona Vacation Rental Pool',
       caption: 'Cloudy, murky water prior to Cactus Cove Pools treatment and chemistry reset.'
     },
     {
       src: 'assets/work-after.jpg',
       title: 'After · Cactus Cove Crystal Reset',
-      caption: 'Exact same Scottsdale pool restored to glowing electric turquoise and balanced clarity.'
+      caption: 'Exact same Arizona pool restored to glowing electric turquoise and balanced clarity.'
     },
     {
       src: 'assets/work-green-split.jpg',
@@ -279,7 +279,7 @@
     },
     {
       src: 'assets/work-route-1.jpg',
-      title: 'Weekly Pool Service · Scottsdale',
+      title: 'Weekly Pool Service · Arizona',
       caption: 'Glass-clear water, spotless travertine coping, and Arizona-tuned chemistry.'
     },
     {
